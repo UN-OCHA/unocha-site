@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2382bc5619b60776cb6962f36a0bb042",
+    "content-hash": "df3e10037c8f85a3d817238b92c26a91",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -5445,20 +5445,14 @@
         },
         {
             "name": "drupal/viewsreference",
-            "version": "2.0.0-beta15",
+            "version": "dev-2.x",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/viewsreference.git",
-                "reference": "8.x-2.0-beta15"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/viewsreference-8.x-2.0-beta15.zip",
-                "reference": "8.x-2.0-beta15",
-                "shasum": "05900c6e7fedc98dccb46be3eb08bac9fe76e78f"
+                "reference": "6d445f1c350924f33663b25de463223cf98b5147"
             },
             "require": {
-                "drupal/core": "^10 || ^11 || ^12"
+                "drupal/core": "^10.3 || ^11.2 || ^12"
             },
             "conflict": {
                 "drupal/viewsreferennce": "*"
@@ -5469,12 +5463,15 @@
             },
             "type": "drupal-module",
             "extra": {
+                "branch-alias": {
+                    "dev-2.x": "2.x-dev"
+                },
                 "drupal": {
-                    "version": "8.x-2.0-beta15",
-                    "datestamp": "1796123420",
+                    "version": "8.x-2.0-beta17+2-dev",
+                    "datestamp": "1796824314",
                     "security-coverage": {
                         "status": "not-covered",
-                        "message": "Beta releases are not covered by Drupal security advisories."
+                        "message": "Dev releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -5509,8 +5506,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/viewsreference",
                 "issues": "https://www.drupal.org/project/issues/viewsreference"
-            },
-            "published-time": "2026-12-01T11:09:59+00:00"
+            }
         },
         {
             "name": "drupal/xmlsitemap",
@@ -19570,7 +19566,7 @@
         "drupal/menu_breadcrumb": 15,
         "drupal/openid_connect_windows_aad": 10,
         "drupal/samples": 10,
-        "drupal/viewsreference": 10
+        "drupal/viewsreference": 20
     },
     "prefer-stable": true,
     "prefer-lowest": false,
