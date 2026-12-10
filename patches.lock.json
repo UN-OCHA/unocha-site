@@ -1,5 +1,5 @@
 {
-    "_hash": "5968ecd41feda824f645996aeda42b5d8a52ec9e4bdd6d385b86f8da38a19aab",
+    "_hash": "8a036035c62fe0ac75b17b2e03993d5bfbfc392032e89f53cadf15b0e05afb0e",
     "patches": {
         "drupal/ckeditor_accordion": [
             {
@@ -95,24 +95,12 @@
                 }
             }
         ],
-        "drupal/username_enumeration_prevention": [
-            {
-                "package": "drupal/username_enumeration_prevention",
-                "description": "Avoid leaking the path via Drupal.settings json",
-                "url": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch",
-                "sha256": "d69c3af6d81a028ee001324682c5ddce14124632b4a83e240cd2f838905ede87",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
         "drupal/viewsreference": [
             {
                 "package": "drupal/viewsreference",
                 "description": "[#3585918] Block titles have disappeared",
                 "url": "https://git.drupalcode.org/project/viewsreference/-/merge_requests/104.diff",
-                "sha256": "7b38ed616d9d97fd313dabb4732204a118e3e9872bc9f650ef253472d13a9102",
+                "sha256": "0eae7896726e36e450ffb75ee0c19aa3e4f6dfa51b40dc23f2f988841207a25b",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
