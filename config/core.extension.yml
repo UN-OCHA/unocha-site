@@ -8,6 +8,7 @@ module:
   breakpoint: 0
   choices: 0
   ckeditor5: 0
+  ckeditor_accordion: 0
   components: 0
   config: 0
   config_split: 0
@@ -49,6 +50,7 @@ module:
   mailsystem: 0
   maintenance200: 0
   media: 0
+  media_entity_twitter: 0
   media_library: 0
   media_library_extend: 0
   memcache: 0

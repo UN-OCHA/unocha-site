@@ -71,6 +71,11 @@ rw-river:
     - common_design_subtheme/rw-brand
     - common_design_subtheme/rw-icons
 
+uno-accordion:
+  css:
+    theme:
+      components/uno-accordion/uno-accordion.css: {}
+
 uno-article:
   css:
     component:
@@ -248,6 +253,11 @@ uno-text-image:
   css:
     theme:
       components/uno-text-image/uno-text-image.css: {}
+
+uno-tweet:
+  css:
+    theme:
+      components/uno-tweet/uno-tweet.css: {}
 
 uno-typography:
   css:

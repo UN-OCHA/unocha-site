@@ -1,6 +1,18 @@
 {
-    "_hash": "129b1ec83d5ac6108499b4db7dbb281ba45303a682dfad0de300f66bf33f28f5",
+    "_hash": "5e8eda061505a9344a3858471570dfbc634b69b6cc6198ec1f05429d4ae237fc",
     "patches": {
+        "drupal/ckeditor_accordion": [
+            {
+                "package": "drupal/ckeditor_accordion",
+                "description": "Missing schema - #3549297",
+                "url": "PATCHES/ckeditor_accordion-missing-schema-3549297.patch",
+                "sha256": "32a2ba9b7cecc9f4fef53db93e3a468a49668b5b6ee4a5d7ab827a212be369d5",
+                "depth": 1,
+                "extra": {
+                    "provenance": "patches-file:composer.patches.json"
+                }
+            }
+        ],
         "drupal/datetime_range_timezone": [
             {
                 "package": "drupal/datetime_range_timezone",
@@ -59,18 +71,6 @@
                 }
             }
         ],
-        "drupal/menu_breadcrumb": [
-            {
-                "package": "drupal/menu_breadcrumb",
-                "description": "https://www.drupal.org/project/menu_breadcrumb/issues/3567562",
-                "url": "PATCHES/menu_breadcrumb-fix-empty-links-geturl-null-3567562.patch",
-                "sha256": "978b815c8dea0350db55229c0b2618b18e1dce0b614b756a3c15da07fba73e91",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
         "drupal/social_auth": [
             {
                 "package": "drupal/social_auth",
@@ -95,24 +95,12 @@
                 }
             }
         ],
-        "drupal/username_enumeration_prevention": [
-            {
-                "package": "drupal/username_enumeration_prevention",
-                "description": "Avoid leaking the path via Drupal.settings json",
-                "url": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch",
-                "sha256": "d69c3af6d81a028ee001324682c5ddce14124632b4a83e240cd2f838905ede87",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
         "drupal/viewsreference": [
             {
                 "package": "drupal/viewsreference",
                 "description": "[#3585918] Block titles have disappeared",
                 "url": "https://git.drupalcode.org/project/viewsreference/-/merge_requests/104.diff",
-                "sha256": "7b38ed616d9d97fd313dabb4732204a118e3e9872bc9f650ef253472d13a9102",
+                "sha256": "9d46a5954e9173ceaf6f7570244457eb58ac200ffdd58dc9bf03e5580f156cf7",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"

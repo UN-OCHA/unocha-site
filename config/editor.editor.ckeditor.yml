@@ -22,6 +22,8 @@ settings:
       - blockQuote
       - heading
       - style
+      - Accordion
+      - drupalMedia
       - '|'
       - sourceEditing
   plugins:
@@ -41,9 +43,6 @@ settings:
     ckeditor5_sourceEditing:
       allowed_tags:
         - '<cite>'
-        - '<dl>'
-        - '<dt>'
-        - '<dd>'
         - '<h2 id>'
         - '<h3 id>'
         - '<h4 id>'
@@ -66,5 +65,7 @@ settings:
     linkit_extension:
       linkit_enabled: true
       linkit_profile: default
+    media_media:
+      allow_view_mode_override: false
 image_upload:
   status: false
