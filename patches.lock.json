@@ -1,5 +1,5 @@
 {
-    "_hash": "5e8eda061505a9344a3858471570dfbc634b69b6cc6198ec1f05429d4ae237fc",
+    "_hash": "9fd29c43fb44b5ec8e24623369b8b8ddc59d7f3ec7ff9051eaa760da9826c73e",
     "patches": {
         "drupal/ckeditor_accordion": [
             {
@@ -100,7 +100,7 @@
                 "package": "drupal/viewsreference",
                 "description": "[#3585918] Block titles have disappeared",
                 "url": "https://git.drupalcode.org/project/viewsreference/-/merge_requests/104.diff",
-                "sha256": "9d46a5954e9173ceaf6f7570244457eb58ac200ffdd58dc9bf03e5580f156cf7",
+                "sha256": "b905cccb26073f3c16431b6cedaf4a5d67d1f93406a335bb675ba5783f3bfb03",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
