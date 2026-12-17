@@ -21,7 +21,6 @@
     <ini name="error_reporting" value="22527"/>
     <!-- Do not limit the amount of memory tests take to run. -->
     <ini name="memory_limit" value="-1"/>
-    <env name="SYMFONY_DEPRECATIONS_HELPER" value="disabled"/>
     <env name="DTT_BASE_URL" value="http://unocha-test-site/"/>
     <env name="DTT_API_URL" value="http://localhost:9222"/>
     <!-- Example SIMPLETEST_BASE_URL value: http://localhost -->
@@ -44,6 +43,30 @@
     <!-- Example for changing the driver args to webdriver tests MINK_DRIVER_ARGS_WEBDRIVER value: '["chrome", { "chromeOptions": { "w3c": false } }, "http://localhost:4444/wd/hub"]' For using the Firefox browser, replace "chrome" with "firefox" -->
     <env name="MINK_DRIVER_ARGS_WEBDRIVER" value=''/>
   </php>
+  <extensions>
+    <!-- Deprecation handler.
+      This extension allows to ignore some deprecations on the project overall,
+      and/or to enable the Symfony debug classloader to trigger deprecations
+      while checking class parameters and return types at class loading time.
+      The configuration defined here can be overridden by defining the
+      environment variable DRUPAL_DEPRECATION_FILTER_CONFIG whose value must be
+      a JSON string containing an array with the same parameter names as keys.
+      For example,
+      DRUPAL_DEPRECATION_FILTER_CONFIG='{"enableDebugClassLoader":false}'
+    -->
+    <bootstrap class="Drupal\TestTools\Extension\DeprecationBridge\DeprecationHandler">
+      <!-- Set to true to enable project level deprecation ignore patterns.
+        The deprecations ignored with this mechanism are not relayed to PHPUnit
+        for processing. -->
+      <parameter name="enableProjectIgnores" value="true"/>
+      <!-- The path to a file containing the deprecation ignore patterns.
+        Relative paths are resolved against Drupal's root directory. -->
+      <parameter name="projectIgnoreFile" value="core/.deprecation-ignore.txt"/>
+      <!-- Set to true to enable Symfony's DebugClassLoader.
+        See https://github.com/symfony/error-handler -->
+      <parameter name="enableDebugClassLoader" value="true"/>
+    </bootstrap>
+  </extensions>
   <testsuites>
     <testsuite name="Unit">
       <directory>./html/modules/custom/*/tests/src/Unit</directory>
