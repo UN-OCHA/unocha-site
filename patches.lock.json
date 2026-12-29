@@ -1,18 +1,6 @@
 {
-    "_hash": "9fd29c43fb44b5ec8e24623369b8b8ddc59d7f3ec7ff9051eaa760da9826c73e",
+    "_hash": "ee230e1637595d15952aed45fac602a33dbafc855164fe2805c419ddef95250f",
     "patches": {
-        "drupal/ckeditor_accordion": [
-            {
-                "package": "drupal/ckeditor_accordion",
-                "description": "Missing schema - #3549297",
-                "url": "PATCHES/ckeditor_accordion-missing-schema-3549297.patch",
-                "sha256": "32a2ba9b7cecc9f4fef53db93e3a468a49668b5b6ee4a5d7ab827a212be369d5",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
         "drupal/datetime_range_timezone": [
             {
                 "package": "drupal/datetime_range_timezone",

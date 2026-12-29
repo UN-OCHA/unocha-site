@@ -136,7 +136,8 @@
                     "medium": { "on-audit": true, "reason": "Do not alert on medium severity issues." }
                 },
                 "ignore-id": {
-                    "GHSA-mg8j-w93w-xjgc": "OPS-10899 - we do not store the hash salt in a file"
+                    "GHSA-mg8j-w93w-xjgc": "OPS-10899 - we do not store the hash salt in a file",
+                    "PKSA-7dv8-vm1j-5q8t": "OPS-12414 - allow an insecure masterminds/html5 so we can upgrade."
                 }
             },
             "abandoned": {
