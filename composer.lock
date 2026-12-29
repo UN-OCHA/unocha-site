@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a00db87ed69136d5737992a60cda406f",
+    "content-hash": "a8f8cd7cd173cd4b5fcc84edbf382ac5",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -221,12 +221,12 @@
             "version": "v10.2.0-patch2",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Choices-js/Choices.git",
+                "url": "git@github.com:jshjohnson/Choices.git",
                 "reference": "68d7cad86dbd0603b3c8d2afcb4b05f56f7e9ba7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Choices-js/Choices/zipball/68d7cad86dbd0603b3c8d2afcb4b05f56f7e9ba7",
+                "url": "https://api.github.com/repos/jshjohnson/Choices/zipball/68d7cad86dbd0603b3c8d2afcb4b05f56f7e9ba7",
                 "reference": "68d7cad86dbd0603b3c8d2afcb4b05f56f7e9ba7"
             },
             "type": "bower-asset"
